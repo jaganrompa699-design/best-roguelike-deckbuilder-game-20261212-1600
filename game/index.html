@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Ledger — a roguelike deckbuilder</title>
+<meta name="description" content="Climb the Drowned Bellworks. Build a deck of ember cards, read enemy intents, spend energy wisely, and ring the last bell.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage" aria-label="Cinder Ledger game stage">
+  <canvas id="backdrop" width="1280" height="720" aria-hidden="true"></canvas>
+  <div id="app"></div>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="overlay"></div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="padding:40px;font-size:20px">Cinder Ledger needs JavaScript to ring its bells.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
